@@ -1,0 +1,9 @@
+{
+    "java.errors.incompleteClasspath.severity": "ignore",
+    "[java]": {
+        "editor.defaultFormatter": "redhat.java",
+        "editor.formatOnSave": false
+    },
+    "java.codeGeneration.useBlocks": true,
+    "java.configuration.checkProjectSettingsExclusions": false
+}
